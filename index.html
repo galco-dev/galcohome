@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Galco | Parent Company for Fyn, Jobpeak, Tutorii &amp; Premier Blueprint</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary": "#ffffff",
+                    "background": "#f8f9ff",
+                    "secondary-container": "#2170e4",
+                    "inverse-on-surface": "#eaf1ff",
+                    "on-secondary": "#ffffff",
+                    "primary-container": "#131b2e",
+                    "on-secondary-container": "#fefcff",
+                    "outline": "#76777d",
+                    "surface-container-highest": "#d3e4fe",
+                    "surface-variant": "#d3e4fe",
+                    "primary": "#000000",
+                    "surface": "#f8f9ff",
+                    "on-tertiary-fixed": "#07006c",
+                    "secondary": "#0058be",
+                    "on-primary-fixed-variant": "#3f465c",
+                    "on-error": "#ffffff",
+                    "secondary-fixed-dim": "#adc6ff",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed": "#e1e0ff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed": "#001a42",
+                    "primary-fixed-dim": "#bec6e0",
+                    "on-surface": "#0b1c30",
+                    "surface-bright": "#f8f9ff",
+                    "on-tertiary-container": "#7073ff",
+                    "on-primary-fixed": "#131b2e",
+                    "outline-variant": "#c6c6cd",
+                    "tertiary-container": "#07006c",
+                    "surface-container-high": "#dce9ff",
+                    "inverse-surface": "#213145",
+                    "on-tertiary-fixed-variant": "#2f2ebe",
+                    "tertiary": "#000000",
+                    "tertiary-fixed-dim": "#c0c1ff",
+                    "on-surface-variant": "#45464d",
+                    "primary-fixed": "#dae2fd",
+                    "surface-tint": "#565e74",
+                    "secondary-fixed": "#d8e2ff",
+                    "on-secondary-fixed-variant": "#004395",
+                    "surface-container-low": "#eff4ff",
+                    "inverse-primary": "#bec6e0",
+                    "on-primary-container": "#7c839b",
+                    "on-tertiary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "surface-container": "#e5eeff",
+                    "surface-dim": "#cbdbf5",
+                    "error": "#ba1a1a",
+                    "on-background": "#0b1c30"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "3xl": "64px",
+                    "2xl": "48px",
+                    "lg": "24px",
+                    "sm": "8px",
+                    "md": "16px",
+                    "xl": "32px",
+                    "xs": "4px",
+                    "container-max": "1280px",
+                    "margin-mobile": "16px",
+                    "unit": "4px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "display-lg-mobile": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "body-md": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "1.25", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .premium-card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .premium-card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+            border-color: #2170e4;
+        }
+        .glossy-finish {
+            background: linear-gradient(135deg, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0.4) 100%);
+            backdrop-filter: blur(10px);
+        }
+        .electric-glow {
+            box-shadow: 0 0 20px rgba(33, 112, 228, 0.15);
+        }
+        [id] {
+            scroll-margin-top: 96px;
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-surface overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface dark:bg-primary-container border-b border-outline-variant dark:border-outline shadow-sm dark:shadow-none h-20">
+<div class="max-w-container-max mx-auto px-lg flex items-center justify-between h-full">
+<div class="flex items-center gap-xl">
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-on-primary-container">Galco</span>
+<div class="hidden md:flex items-center gap-lg">
+<a class="text-secondary font-bold border-b-2 border-secondary pb-1 font-label-md text-label-md" href="#tutorii">Tutorii</a>
+<a class="text-on-surface-variant dark:text-on-primary-fixed-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200 font-label-md text-label-md" href="#fyn">Fyn</a>
+<a class="text-on-surface-variant dark:text-on-primary-fixed-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200 font-label-md text-label-md" href="#jobpeak">Jobpeak</a>
+<a class="text-on-surface-variant dark:text-on-primary-fixed-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200 font-label-md text-label-md" href="#premier-blueprint">Premier Blueprint</a>
+<a class="text-on-surface-variant dark:text-on-primary-fixed-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200 font-label-md text-label-md" href="#about">About Galco</a>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<button class="px-lg py-sm bg-secondary text-on-secondary rounded-lg font-label-md active:scale-95 transition-transform hover:bg-secondary-container">
+                    Contact Us
+                </button>
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-br from-white via-surface-container-low to-surface-container-high opacity-70"></div>
+<div class="absolute inset-0 bg-cover bg-center mix-blend-overlay opacity-30" data-alt="A sophisticated, high-tech abstract background with floating minimalist architectural lines and geometric nodes, representing a parent company's multi-sector portfolio. The lighting is soft and corporate, utilizing a palette of cool whites, slate grays, and subtle electric blue highlights." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCWxmAvSL0iQpO4IqbmG3bAZqiLujsa2X3YUUw1kWH1EZq3mUkIPAkgHNcS_W45lEvnbSdNafUrMZVi3BBsd82akAK6kwaKsDMsyUajXdjMu7uxtkagLUliWZhJwxSXk4EHMcqzT-k2c_Ir3jVYH15HC4-9g6hSbzCJOSTJW1ke58hJeDz1YvYo4t_0e84w5kmUjUHTg1ey-K-yWCA0vvagsqlIcPVIEweRE3EyOtFmdJs-QQnff-ERMA')"></div>
+<!-- Subtle grid pattern overlay -->
+<div class="absolute inset-0" style="background-image: radial-gradient(circle, #2170e4 0.5px, transparent 0.5px); background-size: 48px 48px; opacity: 0.1;"></div>
+</div>
+<div class="max-w-container-max mx-auto px-lg relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-2xl items-center">
+<div class="space-y-xl">
+<div class="inline-flex items-center gap-sm px-md py-xs bg-surface-container-highest rounded-full border border-secondary/20">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-sm text-secondary uppercase tracking-widest">Parent Company</span>
+</div>
+<h1 class="font-display-lg text-display-lg-mobile lg:text-display-lg text-on-surface leading-tight">
+                        Building Category-Defining Products Across <span class="text-secondary">AI, Education, Hiring &amp; Real Estate</span>
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                        Galco is the parent company behind Fyn, Jobpeak, Tutorii, and Premier Blueprint — four independent ventures spanning conversational AI, technical hiring, AI-driven tutoring, and real estate operations.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-md">
+<button class="px-2xl py-md bg-secondary text-on-secondary font-label-md rounded-lg flex items-center justify-center gap-sm hover:bg-secondary-container transition-all electric-glow active:scale-95" onclick="document.getElementById('portfolio').scrollIntoView({behavior:'smooth'})">
+                            Explore Our Portfolio
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="px-2xl py-md border border-outline-variant text-on-surface font-label-md rounded-lg hover:bg-surface-container transition-all active:scale-95" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+                            Learn About Galco
+                        </button>
+</div>
+</div>
+<div class="hidden lg:block relative">
+<div class="aspect-square relative flex items-center justify-center">
+<div class="absolute inset-0 bg-secondary rounded-full blur-[120px] opacity-10 animate-pulse"></div>
+<div class="relative z-10 w-full h-full p-xl">
+<div class="w-full h-full rounded-xl border border-outline-variant/30 bg-white/40 backdrop-blur-md p-md shadow-2xl relative overflow-hidden group">
+<img class="w-full h-full object-cover rounded-lg group-hover:scale-105 transition-transform duration-700" data-alt="A professional, high-fidelity 3D render of a futuristic server farm or high-tech circuit interface, representing an AI conversational engine. The aesthetic is clean, minimalist, and utilizes a cool color palette of deep navy, electric blue, and bright whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD54QF1M6iepuEWzt6ozdvKzy6zvpq-YgYp3e6uUyG1bTyxGJIxob0W-x8Xdf3GSAcrKVR6Zf8WJqnyqH_sSXkDyjmW0Wyt5OLjrVRSL4BvOTg_WhyComd1nCzeRm9s95HIcsKqHxD2P2wfzJvW8ICGe7aQsVdFH2gytYan9Ap-7h5wbS17DLCJgB0uBREvgRvna3U8q43SxD80_u2bxyufcRW5EONtBlN3zwM0B243mKyH9tzYZQlR4w"/>
+<div class="absolute bottom-xl left-xl right-xl p-lg bg-primary-container/90 backdrop-blur-xl rounded-xl border border-white/10 text-white">
+<p class="font-label-sm text-secondary-fixed mb-xs">Portfolio Company</p>
+<p class="font-headline-md">Fyn — Conversational AI Engine</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Portfolio Grid -->
+<section class="py-3xl bg-white" id="portfolio">
+<div class="max-w-container-max mx-auto px-lg">
+<div class="text-center mb-2xl">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-md">Our Portfolio</h2>
+<p class="font-body-md text-on-surface-variant max-w-2xl mx-auto">
+                        Galco operates four independent companies, each solving a distinct problem with focused, specialized execution.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-lg">
+<!-- Tutorii Card -->
+<div class="p-xl rounded-xl border border-outline-variant bg-surface-container-low premium-card-hover group" id="tutorii">
+<div class="w-12 h-12 rounded-lg bg-white flex items-center justify-center text-secondary mb-lg shadow-sm border border-outline-variant/50 group-hover:bg-secondary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">school</span>
+</div>
+<p class="font-label-sm text-secondary uppercase tracking-widest mb-xs">EdTech</p>
+<h3 class="font-headline-md text-on-surface mb-sm">Tutorii</h3>
+<p class="font-body-md text-on-surface-variant mb-xl">AI-driven WhatsApp tutoring and outreach that runs stage-aware conversations — from first contact to enrollment.</p>
+<a class="inline-flex items-center gap-xs font-label-md text-secondary group-hover:gap-sm transition-all" href="#">
+                            Learn More <span class="material-symbols-outlined text-sm">north_east</span>
+</a>
+</div>
+<!-- Fyn Card -->
+<div class="p-xl rounded-xl border border-outline-variant bg-surface-container-low premium-card-hover group" id="fyn">
+<div class="w-12 h-12 rounded-lg bg-white flex items-center justify-center text-secondary mb-lg shadow-sm border border-outline-variant/50 group-hover:bg-secondary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">forum</span>
+</div>
+<p class="font-label-sm text-secondary uppercase tracking-widest mb-xs">AI Labs</p>
+<h3 class="font-headline-md text-on-surface mb-sm">Fyn</h3>
+<p class="font-body-md text-on-surface-variant mb-xl">A conversational AI platform that turns messaging into meaningful, revenue-driving relationships through adaptive chat personas.</p>
+<a class="inline-flex items-center gap-xs font-label-md text-secondary group-hover:gap-sm transition-all" href="#">
+                            Learn More <span class="material-symbols-outlined text-sm">north_east</span>
+</a>
+</div>
+<!-- Jobpeak Card -->
+<div class="p-xl rounded-xl border border-outline-variant bg-surface-container-low premium-card-hover group" id="jobpeak">
+<div class="w-12 h-12 rounded-lg bg-white flex items-center justify-center text-secondary mb-lg shadow-sm border border-outline-variant/50 group-hover:bg-secondary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">fact_check</span>
+</div>
+<p class="font-label-sm text-secondary uppercase tracking-widest mb-xs">HR Tech</p>
+<h3 class="font-headline-md text-on-surface mb-sm">Jobpeak</h3>
+<p class="font-body-md text-on-surface-variant mb-xl">A technical hiring platform that screens candidates with subject-specific assessments — from coding and finance to science and behavioral fit.</p>
+<a class="inline-flex items-center gap-xs font-label-md text-secondary group-hover:gap-sm transition-all" href="#">
+                            Learn More <span class="material-symbols-outlined text-sm">north_east</span>
+</a>
+</div>
+<!-- Premier Blueprint Card -->
+<div class="p-xl rounded-xl border border-outline-variant bg-surface-container-low premium-card-hover group" id="premier-blueprint">
+<div class="w-12 h-12 rounded-lg bg-white flex items-center justify-center text-secondary mb-lg shadow-sm border border-outline-variant/50 group-hover:bg-secondary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">domain</span>
+</div>
+<p class="font-label-sm text-secondary uppercase tracking-widest mb-xs">PropTech</p>
+<h3 class="font-headline-md text-on-surface mb-sm">Premier Blueprint</h3>
+<p class="font-body-md text-on-surface-variant mb-xl">A real estate operating system for the Dubai market, streamlining property management, transactions, and client operations end-to-end.</p>
+<a class="inline-flex items-center gap-xs font-label-md text-secondary group-hover:gap-sm transition-all" href="#">
+                            Learn More <span class="material-symbols-outlined text-sm">north_east</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Projects -->
+<section class="py-3xl bg-background">
+<div class="max-w-container-max mx-auto px-lg">
+<div class="flex flex-col md:flex-row justify-between items-end mb-2xl gap-lg">
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-md">Inside the Portfolio</h2>
+<p class="font-body-md text-on-surface-variant">A closer look at what each Galco company is building.</p>
+</div>
+<button class="px-xl py-sm border border-outline-variant rounded-lg font-label-md hover:bg-white transition-colors" onclick="document.getElementById('portfolio').scrollIntoView({behavior:'smooth'})">Meet Every Company</button>
+</div>
+<!-- Large Feature: Tutorii -->
+<div class="relative rounded-xl overflow-hidden group shadow-sm min-h-[420px] mb-lg">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A futuristic classroom concept where students interact with glowing, 3D holographic educational models, representing AI-driven tutoring delivered over messaging. The room is filled with soft, warm light contrasting with sharp electric blue holographic light. The mood is clean and sophisticated." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgj5bF3ejQlhoYK5-Kbu6YgZaolPxJD3MoAzRRkK3TEvV-gHnWjlKcrjR_aE44MdA9U_debIduKtcETa13Bwxt0OpmRbQW4ksNbHdpqoiL_mdVnXvMHERAPae0nhmNK-WF6wt1zJ5qQ728rRXKPtaS8cYeIzqHjVwmQG-mDIVo5FuAW4LQO-lWCDmgQ3ebTR2GzuoHtHMpe_D5RbyRzu4WxjSr6-FKIhUoKZjdVetTF7PqPOS_52xT-w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container via-primary-container/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-2xl">
+<span class="px-md py-xs bg-secondary text-white font-label-sm rounded-full mb-md inline-block uppercase tracking-widest">EdTech</span>
+<h3 class="font-display-lg text-white mb-md">AI-Driven Tutoring, Delivered Over WhatsApp</h3>
+<p class="font-body-lg text-on-secondary-fixed-variant max-w-lg mb-xl">Tutorii runs stage-aware conversations that guide students from first contact to enrollment, blending structured AI decisioning with real human warmth.</p>
+<button class="px-xl py-md bg-white text-primary-container font-label-md rounded-lg flex items-center gap-sm hover:bg-secondary-fixed transition-colors">
+                                Learn More <span class="material-symbols-outlined">open_in_new</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-lg">
+<!-- Fyn tile -->
+<div class="relative rounded-xl overflow-hidden group shadow-sm min-h-[260px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="An abstract visualization of conversational AI, glowing chat bubbles and neural connections in deep navy and electric blue, representing a conversational AI platform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmxHYoNqtKsFGSm5tg2bSSuQd9KaJ3PKfZwdXMI4bwACd3kazN2RFlIs84DOo1aLEqZJUDqAr92IZgUuNIABEFVfPbxvuLR_3Yz5QQowhE_5jRM4__L8N_WIAMtuLPH-kAXiQY4aaxjT2ZFb9YTTH_3nRS2l4-I7WY8JNGMjySElmHByjrhdlu9wtouhivseW8pqec0IY1bvJEbL9I_1F_kDwqpooJR7onqFqK_HyuR9fQqgShsxM9hQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-lg">
+<span class="px-md py-xs bg-secondary-container text-white font-label-sm rounded-full mb-sm inline-block">AI Labs</span>
+<h3 class="font-headline-md text-white">Fyn — Conversational AI</h3>
+</div>
+</div>
+<!-- Jobpeak tile -->
+<div class="relative rounded-xl overflow-hidden group shadow-sm min-h-[260px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A high-end modern developer workspace with monitors displaying assessment dashboards and candidate scoring interfaces, representing a technical hiring platform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmxHYoNqtKsFGSm5tg2bSSuQd9KaJ3PKfZwdXMI4bwACd3kazN2RFlIs84DOo1aLEqZJUDqAr92IZgUuNIABEFVfPbxvuLR_3Yz5QQowhE_5jRM4__L8N_WIAMtuLPH-kAXiQY4aaxjT2ZFb9YTTH_3nRS2l4-I7WY8JNGMjySElmHByjrhdlu9wtouhivseW8pqec0IY1bvJEbL9I_1F_kDwqpooJR7onqFqK_HyuR9fQqgShsxM9hQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-lg">
+<span class="px-md py-xs bg-secondary-container text-white font-label-sm rounded-full mb-sm inline-block">HR Tech</span>
+<h3 class="font-headline-md text-white">Jobpeak — Technical Hiring</h3>
+</div>
+</div>
+<!-- Premier Blueprint tile -->
+<div class="relative rounded-xl overflow-hidden group shadow-sm min-h-[260px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A modern Dubai skyline viewed through a digital overlay of glowing hexagonal nodes and connection lines, representing a real estate operating system. The lighting is dusk-toned with vibrant blue highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCluJUWfkBtGdwlLaQBgNymGJuZrFJzu4_CFf7oW_wZ-9_dO0XcwNcssNxtA4RpbGUzXBQXucbcMOinaYiDTgfQDyjW-Lhkj4Kr__T7oRZM3JtTmGb-hRRRQVpcLjKIkzEpDP6Jcvk-5CJlv_BmrGtPWGhmwmllCTNqm2BqZ4WfbyQfUAW9RvbFadn31ZmIK14UTJJWcJ6TvF1ki-UFLIu1Qt2SYze952EmkabL1byNuKbd7SbgkslZnQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-lg">
+<span class="px-md py-xs bg-secondary-container text-white font-label-sm rounded-full mb-sm inline-block">PropTech</span>
+<h3 class="font-headline-md text-white">Premier Blueprint — Real Estate OS</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Galco Section -->
+<section class="py-3xl relative bg-primary-container overflow-hidden" id="about">
+<!-- Animated background effect -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<div class="absolute top-0 left-0 w-full h-full" style="background-image: linear-gradient(to right, #2170e4 1px, transparent 1px), linear-gradient(to bottom, #2170e4 1px, transparent 1px); background-size: 80px 80px;"></div>
+</div>
+<div class="max-w-container-max mx-auto px-lg relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-2xl items-center">
+<div>
+<h2 class="font-display-lg text-white mb-xl">One Parent Company. <br/><span class="text-secondary-fixed-dim">Four Ventures.</span></h2>
+<p class="font-body-lg text-on-primary-container mb-2xl max-w-lg">
+                            Galco is the holding company behind Fyn, Jobpeak, Tutorii, and Premier Blueprint. We don't just invest — we build, operate, and scale each product ourselves, from first line of code to first customer.
+                        </p>
+<div class="grid grid-cols-2 gap-xl">
+<div>
+<p class="font-display-lg text-white">4</p>
+<p class="font-label-md text-on-primary-container uppercase tracking-widest">Portfolio Companies</p>
+</div>
+<div>
+<p class="font-display-lg text-white">4</p>
+<p class="font-label-md text-on-primary-container uppercase tracking-widest">Industries Served</p>
+</div>
+<div>
+<p class="font-display-lg text-white">100%</p>
+<p class="font-label-md text-on-primary-container uppercase tracking-widest">Built In-House</p>
+</div>
+<div>
+<p class="font-display-lg text-white">24/7</p>
+<p class="font-label-md text-on-primary-container uppercase tracking-widest">Active Development</p>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="aspect-video bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-md flex items-center justify-center overflow-hidden">
+<div class="w-full h-full relative">
+<div class="absolute inset-0 bg-secondary rounded-full blur-[100px] opacity-20"></div>
+<div class="w-full h-full flex flex-col justify-center items-center text-center p-xl">
+<span class="material-symbols-outlined text-white text-[120px] mb-lg opacity-20">public</span>
+<h3 class="font-headline-lg text-white">Galco Command Center</h3>
+<p class="font-body-md text-on-primary-container mt-md">Centralized Operations Across the Portfolio</p>
+<div class="mt-xl flex flex-wrap justify-center gap-md">
+<div class="flex items-center gap-xs">
+<span class="w-2 h-2 rounded-full bg-green-500"></span>
+<span class="text-xs text-on-primary-container font-mono">FYN ONLINE</span>
+</div>
+<div class="flex items-center gap-xs">
+<span class="w-2 h-2 rounded-full bg-green-500"></span>
+<span class="text-xs text-on-primary-container font-mono">JOBPEAK ONLINE</span>
+</div>
+<div class="flex items-center gap-xs">
+<span class="w-2 h-2 rounded-full bg-green-500"></span>
+<span class="text-xs text-on-primary-container font-mono">TUTORII ONLINE</span>
+</div>
+<div class="flex items-center gap-xs">
+<span class="w-2 h-2 rounded-full bg-green-500"></span>
+<span class="text-xs text-on-primary-container font-mono">PREMIER BLUEPRINT ONLINE</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-3xl bg-white">
+<div class="max-w-container-max mx-auto px-lg">
+<div class="bg-surface-container-low rounded-3xl p-2xl lg:p-3xl text-center relative overflow-hidden border border-outline-variant">
+<div class="relative z-10 max-w-3xl mx-auto">
+<h2 class="font-display-lg text-on-surface mb-lg">Ready to explore the Galco portfolio?</h2>
+<p class="font-body-lg text-on-surface-variant mb-2xl">
+                            From conversational AI to real estate operations, Galco builds and operates the technology behind Fyn, Jobpeak, Tutorii, and Premier Blueprint.
+                        </p>
+<div class="flex flex-col sm:flex-row gap-md justify-center">
+<button class="px-2xl py-md bg-secondary text-on-secondary font-label-md rounded-lg hover:bg-secondary-container transition-all active:scale-95 shadow-lg shadow-secondary/20" onclick="document.getElementById('portfolio').scrollIntoView({behavior:'smooth'})">
+                                Explore Our Portfolio
+                            </button>
+<button class="px-2xl py-md border border-outline-variant text-on-surface font-label-md rounded-lg hover:bg-white transition-all active:scale-95">
+                                Contact Galco
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-xl bg-primary-container dark:bg-surface-container-lowest border-t border-outline dark:border-outline-variant">
+<div class="max-w-container-max mx-auto px-lg grid grid-cols-1 md:grid-cols-4 gap-lg">
+<div class="col-span-1 md:col-span-1">
+<span class="font-headline-sm text-headline-sm font-black text-on-secondary-container dark:text-primary">Galco</span>
+<p class="font-body-md text-on-primary-fixed-variant dark:text-on-surface-variant mt-md">
+                    Galco is the parent company behind Fyn, Jobpeak, Tutorii, and Premier Blueprint — building category-defining products across AI, education, hiring, and real estate.
+                </p>
+</div>
+<div>
+<h4 class="font-label-md text-on-primary-container dark:text-on-surface font-bold mb-md">Our Companies</h4>
+<ul class="space-y-sm">
+<li><a class="font-body-md text-on-primary-fixed-variant dark:text-on-surface-variant hover:text-on-secondary dark:hover:text-primary transition-all" href="#fyn">Fyn</a></li>
+<li><a class="font-body-md text-on-primary-fixed-variant dark:text-on-surface-variant hover:text-on-secondary dark:hover:text-primary transition-all" href="#jobpeak">Jobpeak</a></li>
+<li><a class="font-body-md text-on-primary-fixed-variant dark:text-on-surface-variant hover:text-on-secondary dark:hover:text-primary transition-all" href="#tutorii">Tutorii</a></li>
+<li><a class="font-body-md text-on-primary-fixed-variant dark:text-on-surface-variant hover:text-on-secondary dark:hover:text-primary transition-all" href="#premier-blueprint">Premier Blueprint</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-on-primary-container dark:text-on-surface font-bold mb-md">Company</h4>
+<ul class="space-y-sm">
+<li><a class="font-body-md text-on-primary-fixed-variant dark:text-on-surface-variant hover:text-on-secondary dark:hover:text-primary transition-all" href="#about">About Galco</a></li>
+<li><a class="font-body-md text-on-primary-fixed-variant dark:text-on-surface-variant hover:text-on-secondary dark:hover:text-primary transition-all" href="#">GitHub</a></li>
+<li><a class="font-body-md text-on-primary-fixed-variant dark:text-on-surface-variant hover:text-on-secondary dark:hover:text-primary transition-all" href="#">LinkedIn</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-on-primary-container dark:text-on-surface font-bold mb-md">Legal</h4>
+<ul class="space-y-sm">
+<li><a class="font-body-md text-on-primary-fixed-variant dark:text-on-surface-variant hover:text-on-secondary dark:hover:text-primary transition-all" href="#">Privacy Policy</a></li>
+<li><a class="font-body-md text-on-primary-fixed-variant dark:text-on-surface-variant hover:text-on-secondary dark:hover:text-primary transition-all" href="#">Terms of Service</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-lg mt-xl pt-lg border-t border-white/10 dark:border-outline-variant/10 text-center">
+<p class="font-body-md text-on-primary-fixed-variant dark:text-on-surface-variant">© 2026 Galco. All portfolio companies operate under Galco.</p>
+</div>
+</footer>
+<script>
+        // Simple scroll reveal effect for cards
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.premium-card-hover').forEach(el => {
+            el.classList.add('opacity-0', 'translate-y-10', 'transition-all', 'duration-700');
+            observer.observe(el);
+        });
+
+        // Toggle mobile menu logic could go here
+    </script>
+</body></html>
